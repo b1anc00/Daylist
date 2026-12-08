@@ -3,6 +3,7 @@
   <h1>Daylist</h1>
   <p><strong>A little better every day.</strong></p>
   <p>A calm, bilingual task manager for everyday planning.<br>Make space for what matters, one task at a time.</p>
+  <p><strong><a href="https://b1anc00.github.io/Daylist/">Live Demo</a></strong> · <a href="https://github.com/b1anc00/Daylist">Source code</a></p>
   <p><code>HTML5</code> · <code>CSS3</code> · <code>Vanilla JavaScript</code> · <code>LocalStorage</code></p>
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
   <p><a href="#features">Features</a> · <a href="#run-locally">Run locally</a> · <a href="#ai-assisted-development">AI-assisted development</a></p>
@@ -145,6 +146,8 @@ For example, manual review identified distracting task flicker and an overly gre
 
 Browser checks were carried out during development using Codex and Playwright. The original six task-model tests were also rerun independently with Node.js 22.16.0 and all passed. The expanded suite now contains 20 tests; all passed in the final targeted check on Node.js 24.13.1.
 
+On December 8, 2026, the published GitHub Pages application was checked in Chromium using an isolated browser context. The page, CSS, favicon and all six JavaScript modules loaded successfully. Task creation with the button and Enter, completion, deletion, and persistence after reload passed. No console errors or failed resource requests were observed.
+
 To run the optional tests, use a recent Node.js release (verified with 22.16.0; Node.js 24+ also recommended):
 
 ```sh
@@ -158,7 +161,6 @@ Node.js is needed only for these tests, not to run the application.
 - Tasks and preferences are stored locally for the current browser and origin. There is no account, cloud sync, cross-tab synchronization or backup.
 - Undo history and unconfirmed edits are session-only. Storage failures are reported in the interface.
 - Firefox, Safari, physical touch devices and actual screen-reader output have not been verified. Browser automation during development used Chromium, including emulated touch.
-- Public GitHub Pages deployment has not yet been verified.
 
 ---
 
